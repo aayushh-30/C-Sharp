@@ -87,3 +87,57 @@
 //     Console.WriteLine(i);
 // }
 
+// class Student
+// {
+//     public string name;
+//     public int age;
+
+//     public Student(string Name,int Age)
+//     {
+//         name = Name;
+//         age = Age;
+//     }
+// }
+
+//int num1 = 12;
+// int? num2 = 20;
+
+// // Methods of value Extraction
+
+// // Method 1
+// if(num2 is int k)
+// {
+//     System.Console.WriteLine("Num2 is {0}",k);
+// }
+// else
+// {
+//     System.Console.WriteLine("Num2 is Empty");
+// }
+
+// // Method 2
+// if (num2.HasValue)
+// {
+//     System.Console.WriteLine($"Num2 is {num2}");
+// }
+// else
+// {
+//     System.Console.WriteLine("Num2 is Empty!");
+// }
+
+// int? num3 = null;
+
+// int r1 = num3.GetValueOrDefault(); // Default is 0;
+// int r2 = num3.GetValueOrDefault(-1); // Default is set to -1;
+
+int Fun1(ref int num1,out int num2,in int num3)
+{
+    num1 += 10;
+    num2 = num1 + num3;
+    return num1;
+}
+
+int num1 = 10;
+int num2;
+int num3 = 20;
+int result = Fun1(ref num1,out num2,in num3);
+Console.WriteLine($"Result is {result} and num2 is {num2}");
